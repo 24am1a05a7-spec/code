@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Digital ID Card Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Digital ID Card Generator</h2>
+
+<div class="container">
+  <form id="idForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="roll" placeholder="Roll Number" required>
+    <input type="text" id="dept" placeholder="Department" required>
+    <input type="file" id="photo" accept="image/*" required>
+    <button type="submit">Generate ID</button>
+  </form>
+
+  <div class="id-card" id="idCard">
+    <h3>COLLEGE ID CARD</h3>
+    <img id="cardPhoto">
+    <p><b>Name:</b> <span id="cardName"></span></p>
+    <p><b>Roll:</b> <span id="cardRoll"></span></p>
+    <p><b>Dept:</b> <span id="cardDept"></span></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
